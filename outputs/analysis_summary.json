@@ -1,0 +1,74 @@
+{
+  "data_types": {
+    "Temperature": "float64",
+    "Humidity": "float64",
+    "PM2.5": "float64",
+    "PM10": "float64",
+    "NO2": "float64",
+    "SO2": "float64",
+    "CO": "float64",
+    "Proximite_zones_industrielles": "float64",
+    "Densite_population": "float64",
+    "Qualite_air": "int64"
+  },
+  "shape": {
+    "rows": 5000,
+    "columns": 10
+  },
+  "missing_values": {
+    "Temperature": 3,
+    "Humidity": 3,
+    "PM2.5": 5,
+    "PM10": 4,
+    "NO2": 5,
+    "SO2": 1,
+    "CO": 3,
+    "Proximite_zones_industrielles": 0,
+    "Densite_population": 1,
+    "Qualite_air": 0
+  },
+  "imputation_strategy": "Imputation par la médiane pour les variables numériques",
+  "environmental_correlations": {
+    "Temperature": 0.7480771945529789,
+    "Humidity": 0.6028145739574121,
+    "PM2.5": 0.4058417857437515,
+    "PM10": 0.6318564235680806,
+    "NO2": 0.7770027130674054,
+    "SO2": 0.7433646169012408,
+    "CO": 0.918414941870732,
+    "Proximite_zones_industrielles": -0.8299333126902723,
+    "Densite_population": 0.6174079000447782
+  },
+  "top_pollution_contributors": [
+    "Temperature",
+    "SO2",
+    "NO2"
+  ],
+  "outlier_counts": {
+    "PM2.5": 355,
+    "PM10": 326
+  },
+  "pm_stats": {
+    "PM2.5": {
+      "mean": 20.57948728861255,
+      "median": 12.0,
+      "std": 28.06937412091807
+    },
+    "PM10": {
+      "mean": 30.331523302723088,
+      "median": 21.7,
+      "std": 28.068615332200142
+    }
+  },
+  "humidity_quality_correlation": 0.6028145739574121,
+  "density_pm25_relationship": {
+    "correlation": 0.00899007911290881,
+    "slope": 0.00013685643177782948,
+    "intercept": 20.505379143261685
+  },
+  "co_quartiles": {
+    "Q1": 1.03,
+    "Q2": 1.41,
+    "Q3": 1.84
+  }
+}
